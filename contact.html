@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    header {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 20px;
+      background-color: rgb(227, 242, 247);
+      box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.45);
+      margin-bottom: 10px;
+    }
+    .logo img {
+      width: 120px;
+      height: 120px;
+    }
+    .nav {
+      padding: 5px;
+    }
+    .nav ul {}
+
+    .nav ul li {
+      list-style: none;
+      display: inline;
+      margin: 10px;
+    }
+    .nav ul li a {
+      color: rgba(0, 0, 0, 0.79);
+      font-weight: 550;
+      font-size: 35px;
+      text-decoration: none;
+      background-color: rgb(237, 227, 246);
+      padding: 5px;
+      border-radius: 10px;
+    }
+     input {
+      width: 400px;
+      height: 50px;
+      border-radius: 5px;
+      /* background-color:rgb(255, 102, 128)  ; */
+      padding: 10px;
+      font-size: 20px;
+      color: blueviolet;
+      border: 1px solid blue;
+    }
+    main{
+      width: 100%;
+      height: 100%;
+      /* background: #000; */
+    }
+    .container{
+      display: flex;
+      gap: 50px;
+      padding: 50px;
+      position: relative;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .user-details{
+      display: flex;
+      flex-wrap: wrap;
+      box-shadow: 5px 5px 5px 10px gainsboro;
+      width: 700px;
+      background: rgba(255, 255, 255, 0.407);
+      justify-content: center;
+    }
+    .input-box{
+      display: flex;
+      flex-direction: column;
+      margin: 20px;
+    }
+    h1{
+      color: blueviolet;
+      font-size: 100px;
+    }
+.input{
+      width: 250px;
+    }
+    label{
+      color: blue;
+      font-weight: 700;
+      font-size: larger;
+    }
+    button{
+      font-size: 50px;
+      border: 0;
+      cursor: pointer;
+      color: rgb(251, 251, 255);
+      background-color:rgba(165, 42, 42, 0.833) ;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="./logo.png">
+      <!-- <h1>logo</h1> -->
+    </div>
+    <div class="nav">
+      <nav>
+        <ul>  
+    
+          <li><a href="index.html"target='blank'>Home</a></li>
+          <li><a href="about.html"target='blank'>Product</a></li>
+          <li><a href="contact.html"target='blank'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="search-box">
+      <input type="search" placeholder='search for anything......'>
+    </div>
+  </header>
+     <main class="spe">
+       <div class="container">
+        <h1>Registration</h1>
+        <form action="#">
+          <div class="user-details">
+            <div class="input-box">
+              <label for="text"> First Name</label>
+              <input type="text"class='input' placeholder="Enter your name"id='text' >
+            </div>
+             <div class="input-box">
+              <label for="username">Last Name</label>
+              <input type="text"class='input' placeholder="Enter your username"id='username' >
+            </div>
+             <div class="input-box">
+              <label for="email">Email</label>
+              <input type="email"class='input' placeholder="Enter your email"id='email' >
+            </div>     
+             <div class="input-box">
+              <label for="number">Number</label>
+              <input type="number"class='input' placeholder="Enter your number" id="numaber">
+            </div>
+            <div class="input-box">
+              <label for="Password">Password</label>
+                <input type="text"id='Password'class='input' placeholder="Enter your Password" >
+            </div>
+             <div class="input-box">
+              <label class="details"for='confirm'>Confirm Password</label>
+              <input type="text"class='input' placeholder="Confirm your Password"id='confirm' >
+            </div>
+          </div>
+        </form>
+          <div class="button">
+            <button>Register</button>
+            <div>
+      </div>
+     </main>
+</body>
+</html>

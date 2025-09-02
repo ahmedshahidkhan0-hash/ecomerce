@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }   
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding:5px 20px;
+      background-color: rgb(227, 242, 247);
+      box-shadow: 2px 2px 2px 2px rgb(0, 0, 0.45) ;
+      margin-bottom: 10px;
+    }
+    .logo img{
+      width: 120px;
+      height: 120px;
+    }
+    .nav {
+      padding: 5px;
+    }
+    .nav ul {}
+
+    .nav ul li {
+      list-style: none;
+      display: inline;
+      margin: 10px;
+    }
+    .nav ul li a {
+      color: rgba(0, 0, 0, 0.79);
+      font-weight: 550;
+      font-size: 35px;
+      text-decoration: none;
+      background-color: rgb(237, 227, 246);
+      padding: 5px;
+      border-radius: 10px;
+    }
+    input {
+      width: 400px;
+      height: 50px;
+      border-radius: 5px;
+      /* background-color:rgb(255, 102, 128)  ; */
+      padding: 10px;
+      font-size: 20px;
+      color: blueviolet;
+      border: 1px solid blue;
+    }
+    .main-content {
+       display: flex;
+       justify-content: space-between;
+       padding: 20px;
+       align-items: center;
+       background: linear-gradient(to top right , rgba(177, 157, 157, 0.332) ,rgba(0, 0, 255, 0.184) ,rgba(255, 255, 0, 0.31));
+       margin-top: 20px;
+    }
+    .heading-section {
+         color: rgba(50, 156, 205, 0.708);
+         line-height: 100px;
+         font-size: 30px;
+    }
+    .name {
+         color: brown;
+         font-size: 80px;
+         font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     }
+    .hello {
+         color: rgb(35, 29, 29);
+    }
+    .heading-section h3 {
+         font-size: 30px;
+    }
+    .image-section img {
+        width: 400px;
+        height: 500px;
+        filter: brightness(70%);
+    } .about-contact{
+        color: white;
+        background: #000000a2;
+        border-radius: 3px;
+    }
+    .contant-image{
+      /* border-radius:15px 25px 15px 25px; */
+      border-radius: 50%;
+    }
+    .heading-section img{
+      width: 300px;
+      /* justify-self: center; */
+      align-self: center;
+      margin: auto;
+      height: 200px;
+      border-radius: 20px;
+    }     
+    main{
+      display: flex;
+      flex-direction: column;
+      justify-items: center;
+      /* align-items: center; */
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="./logo.png">
+      <!-- <h1>logo</h1> -->
+    </div>
+    <div class="nav">
+      <nav>
+        <ul>
+          <li><a href="#main"target='blank'>Home</a></li>
+          <li><a href="about.html"target='blank'>Product</a></li>
+          <li><a href="contact.html"target='blank'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="search-box">
+      <input type="search" placeholder='search for anything......'>
+    </div>
+  </header>
+       <main id="main">
+      <!--  <div class="sale-pic">
+    <img src="./image copy.png" alt=""> 
+    </div> -->
+        <div class="main-content">
+            <div class="heading-section">
+              <img src="./image copy.png">
+                <h1 class="hello">Hello.<br>My Self <span class="name">Munazza.</span></h1>
+                <h3>This web page for multiple things and here is the sale of 20%.</h3>
+            </div>
+            <div class="image-section">
+                <img src="./malllogo.jpg" alt="" class="contant-image">
+            </div>      
+        </div>
+        <div class="about-contact">
+            <h1>About Us.</h1>
+            <h3>Our company is the best for you because we provide you to your best choice.</h3>
+            <h3>location : Labour colony Site Area.</h3>
+        </div>
+      </main>
+</body>
+</html>

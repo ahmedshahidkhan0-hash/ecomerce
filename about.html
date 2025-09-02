@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding:5px 20px;
+      background-color: rgb(227, 242, 247);
+      box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.45);
+      margin-bottom: 10px;
+    }
+    .logo img{
+      width: 120px;
+      height: 120px;
+    }
+    .nav {
+      padding: 5px;
+    }
+    .nav ul {}
+
+    .nav ul li {
+      list-style: none;
+      display: inline;
+      margin: 10px;
+    }
+    .nav ul li a {
+      color: rgba(0, 0, 0, 0.79);
+      font-weight: 550;
+      font-size: 35px;
+      text-decoration: none;
+      background-color: rgb(237, 227, 246);
+      padding: 5px;
+      border-radius: 10px;
+    }
+    input {
+      width: 400px;
+      height: 50px;
+      border-radius: 5px;
+      /* background-color:rgb(255, 102, 128)  ; */
+      padding: 10px;
+      font-size: 20px;
+      color: blueviolet;
+      border: 1px solid blue;
+    }
+    .t-shirt {
+      justify-content: space-around;
+      display: flex;
+      padding: 20px;
+    }
+    .image-card:hover {
+      transform: scale(1.01);
+    }
+    .watch-card:hover {
+       transform:scale(1.01)
+    }
+    .watch {
+      display: flex;
+      justify-content: space-around;
+    }
+    .perfume{
+      display: flex;
+      justify-content: space-around;
+    }
+    .image-card {
+      display: flex;
+      background-color: white;
+      box-shadow: 5px 5px 5px salmon, -5px -5px 5px rgba(108, 108, 192, 0.933);
+      gap: 20px;
+      width: 200px;
+      height: fit-content;
+      flex-direction: column;
+      border-radius: 20px 5px 50px 5px;
+      padding: 10px;
+    }
+    .watch-card{
+      box-shadow: 5px 5px 5px salmon, -5px -5px 5px rgba(108, 108, 192, 0.933);
+      gap: 20px;
+      width: 200px;
+      height: fit-content;
+      flex-direction: column;
+      border-radius: 20px 5px 50px 5px;
+      padding: 10px;
+    }
+    .sale-amount {
+      text-decoration: none;
+      width: fit-content;
+      padding: 5px;
+      border-radius: 5px;
+      color: white;
+      background-color: red;
+      font-size: larger;
+    }
+    .sale-price{
+      text-decoration: none;
+      width: fit-content;
+      padding: 5px;
+      border-radius: 5px;
+      color: white;
+      background-color: red;
+      font-size: larger;
+    }
+    .price {
+      width: fit-content;
+      border: 0;
+      color: yellow;
+      padding: 3px;
+      border-radius: 3px;
+      background: #000000;
+      font-size: 20px;
+      transition: all 1s;
+    }
+    .rss{
+      width: fit-content;
+      border: 0;
+      color: yellow;
+      padding: 3px;
+      border-radius: 3px;
+      background: #000000;
+      font-size: 20px;
+      transition: all 1s;
+    }
+    .rss:hover{
+      background-color: yellow;
+      color: #000000;
+      font-weight: 700;
+    }
+    .price:hover{
+      background-color: yellow;
+      color: #000000;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="./logo.png">
+      <!-- <h1>logo</h1> -->
+    </div>
+    <div class="nav">
+      <nav>
+        <ul>
+          <li><a href="index.html"target='blank'>Home</a></li>
+          <li><a href="about.html"target='blank'>Product</a></li>
+          <li><a href="contact.html"target='blank'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="search-box">
+      <input type="search" placeholder='search for anything......'>
+    </div>
+  </header>
+  <main>
+    <div class="sale-pic">
+      <div class="t-shirt">
+        <div class="image-card">
+          <p class='sale-amount'>20% off </p>
+          <img src="./boy_t-shirt-removebg-preview.png" class='image-t-shirt'>
+          <button class="price">Rs:2000</button>
+        </div>
+        <div class="image-card">
+          <p class='sale-amount'>20% off </p>
+          <img src="./girl_t-shirt-removebg-preview (1).png" class='image-t-shirt'>
+          <button class="price">Rs:2000</button>
+        </div>
+        <div class="image-card">
+          <p class='sale-amount'>20% off </p>
+          <img src="./kid-pic-removebg-preview.png" class='image-t-shirt'>
+          <button class="price">Rs:2000</button>
+        </div>
+        <div class="image-card">
+          <p class='sale-amount'>20% off </p>
+          <img src="./last_t-shirt-removebg-preview.png" class='image-t-shirt'>
+          <button class="price">Rs:2000</button>
+        </div>
+      </div>
+      <div class="watch">
+      <div class="watch-card">
+        <p class="sale-price">20% off</p>
+        <img src="man_digital_watch-removebg-preview.png" alt="">
+        <button class="rss">Rs:3000</button>
+      </div>
+      <div class="watch-card">
+       <p class="sale-price">20% off</p>
+       <img src="man_watch-removebg-preview.png" alt="">
+       <button class="rss">Rs:3000</button>
+      </div>
+      <div class="watch-card">
+      <p class="sale-price">20% off</p>
+      <img src="woman_digital_watch-removebg-preview.png" alt="">
+      <button class="rss">Rs:3000</button>
+      </div>
+      <div class="watch-card">
+      <p class="sale-price">20% off</p>
+      <img src="woman_watch-removebg-preview.png" alt="">
+      <button class="rss">Rs:3000</button>
+      </div>
+      </div>
+  </main>
+</html>
+</body>
